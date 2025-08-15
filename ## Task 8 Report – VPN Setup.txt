@@ -65,6 +65,6 @@ To understand the role of Virtual Private Networks (VPNs) in protecting privacy 
 VPN, encryption, privacy, tunneling protocols, network security.
 
 *Screenshots Included:*  
-- ProtonVPN download page.  
 - ProtonVPN connected to Japan (JP-FREE#13) server.  
 - IP address before and after VPN connection.  
+
