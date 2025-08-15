@@ -1,0 +1,70 @@
+## Task 8 Report – VPN Setup and Privacy Analysis
+
+*Objective:*  
+To understand the role of Virtual Private Networks (VPNs) in protecting privacy and enabling secure communication.
+
+*Tools Used:*  
+- VPN Client: ProtonVPN Free Tier  
+- Verification Tool: https://whatismyipaddress.com  
+- Optional Speed Test Tool: https://www.speedtest.net  
+
+*Steps Performed:*  
+1. Selected ProtonVPN Free Tier as the VPN service and created a free account on the official ProtonVPN website.  
+2. Downloaded the Windows VPN client installer from ProtonVPN’s official download page.  
+3. Installed the ProtonVPN application and logged in with my registered credentials.  
+4. Checked my original IP address on whatismyipaddress.com before connecting to VPN.  
+5. Connected to the Fastest Free Server (Japan - JP-FREE#13) using the WireGuard (UDP) protocol.  
+6. Verified that my IP address had changed successfully on whatismyipaddress.com.  
+7. Browsed several websites to ensure the connection was encrypted and stable.  
+8. Disconnected the VPN and compared browsing speed and IP address before and after VPN use.  
+9. Researched VPN encryption methods, protocols, benefits, and limitations.
+
+*Observations:*  
+- The VPN masked my real IP address and displayed an IP from Japan.  
+- The browsing experience was secure, but slightly slower compared to direct connection.  
+- Encryption ensured that my online traffic was protected from eavesdropping.  
+
+*VPN Benefits:*  
+- Hides real IP address and location.  
+- Encrypts internet traffic to protect data from interception.  
+- Allows bypassing geo-restrictions for content access.  
+- Provides additional security when using public Wi-Fi.  
+
+*VPN Limitations:*  
+- Slight reduction in internet speed due to encryption overhead.  
+- Some websites or services may block known VPN IP addresses.  
+- Free VPN servers may have bandwidth or server location limits.
+
+*Interview Questions & Answers:*
+
+1. *What is a VPN?*  
+   A Virtual Private Network (VPN) is a service that creates a secure, encrypted connection over the internet, masking your real IP address and routing your traffic through a remote server.
+
+2. *How does a VPN protect privacy?*  
+   It encrypts your internet traffic and hides your IP address, preventing ISPs, hackers, or third parties from tracking your online activities.
+
+3. *Difference between VPN and Proxy?*  
+   A proxy only hides your IP address without encryption, while a VPN both hides your IP and encrypts your traffic for better security.
+
+4. *What is encryption in VPN?*  
+   Encryption in VPN refers to converting readable data into unreadable code using cryptographic algorithms, ensuring that only authorized parties can access the information.
+
+5. *Can VPN guarantee complete anonymity?*  
+   No, a VPN improves privacy and security but does not make you completely anonymous due to potential logging policies and other tracking methods.
+
+6. *What protocols do VPNs use?*  
+   Common VPN protocols include OpenVPN, WireGuard, IKEv2/IPSec, PPTP, and L2TP/IPSec.
+
+7. *What are some VPN limitations?*  
+   Possible slower speeds, blocked access to certain services, and reliance on the VPN provider’s privacy policy.
+
+8. *How does a VPN affect network speed?*  
+   VPNs can reduce speed slightly due to encryption and the longer route traffic takes through the VPN server.
+
+*Key Concepts:*  
+VPN, encryption, privacy, tunneling protocols, network security.
+
+*Screenshots Included:*  
+- ProtonVPN download page.  
+- ProtonVPN connected to Japan (JP-FREE#13) server.  
+- IP address before and after VPN connection.  
